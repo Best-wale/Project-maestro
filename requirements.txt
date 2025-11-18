@@ -1,0 +1,36 @@
+# Django and REST Framework
+Django==4.2.7
+djangorestframework==3.14.0
+django-environ==0.11.2
+psycopg2-binary==2.9.9
+
+# API Clients
+simple-salesforce==1.12.5
+hubspot-api-client==12.0.0
+slack-sdk==3.23.0
+atlassian-python-api==3.41.0
+
+# AI/ML
+langchain==0.0.335
+openai==1.3.5
+
+# Data Validation
+pydantic==2.5.0
+
+# Logging
+structlog==23.2.0
+
+# Async Support
+aiohttp==3.9.1
+
+# Cryptography
+cryptography==41.0.7
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+hypothesis==6.92.1
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dateutil==2.8.2
